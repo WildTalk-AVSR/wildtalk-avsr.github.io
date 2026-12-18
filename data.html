@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AISHELL8-RealScene: a public multi-scenario, multi-view Mandarin audio-visual conversational corpus recorded in five real-world locations. Data page of the WildTalk-AVSR 2027 Challenge." />
+  <title>Data · AISHELL8-RealScene · WildTalk-AVSR 2027</title>
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="assets/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body id="page-top">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top shadow-sm" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">WildTalk-AVSR <span class="brand-year">2027</span></a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarResponsive">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-house me-1"></i>Challenge Home</a></li>
+          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#scenes">Locations</a></li>
+          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#setup">Setup</a></li>
+          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#views">Views</a></li>
+          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#protocols">Protocols</a></li>
+          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#statistics">Statistics</a></li>
+          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#download">Download</a></li>
+          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#publication">Publication</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Subhero -->
+  <header class="subhero" id="top">
+    <div class="container">
+      <div class="hero-badges mb-3">
+        <span class="badge badge-conf"><i class="fa-solid fa-database"></i> Dataset of the <strong>WildTalk-AVSR 2027</strong> Challenge</span>
+      </div>
+      <h1>AISHELL8-RealScene</h1>
+      <p>
+        A public multi-scenario and multi-view audio-visual conversational corpus. Recorded in real indoor and
+        outdoor environments, with synchronized near-field audio, far-field array audio, and three camera views
+        for Mandarin speech research.
+      </p>
+      <a class="btn btn-light btn-lg" href="https://huggingface.co/datasets/SMIIP-lab/AISHELL8-RealScene" target="_blank" rel="noopener"><i class="fa-solid fa-cloud-arrow-down me-1"></i>Download Dataset</a>
+      <a class="btn btn-outline-light btn-lg" href="https://arxiv.org/abs/2606.05763" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines me-1"></i>View Publication</a>
+      <a class="btn btn-outline-light btn-lg" href="index.html"><i class="fa-solid fa-arrow-left me-1"></i>Challenge Home</a>
+    </div>
+  </header>
+
+  <!-- Key metrics -->
+  <section class="section-section" style="padding-top:56px;padding-bottom:24px;">
+    <div class="container">
+      <div class="data-metrics">
+        <div class="data-metric"><div class="num">102<small> h</small></div><div class="lab">Synchronized data</div></div>
+        <div class="data-metric"><div class="num">171</div><div class="lab">F-speakers</div></div>
+        <div class="data-metric"><div class="num">5</div><div class="lab">Real-world locations</div></div>
+        <div class="data-metric"><div class="num">3</div><div class="lab">Camera views</div></div>
+        <div class="data-metric"><div class="num">8<small>-ch</small></div><div class="lab">Far-field audio</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section-section" id="about" style="padding-top:56px;">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title">About the Corpus</h2>
+      </div>
+      <p>
+        AISHELL8-RealScene captures conversational Mandarin where real speech systems must work: around other
+        people, environmental sound, changing viewpoints, and natural interference. Foreground speakers
+        (F-speakers) are the target participants. They converse with one another or interact with an intelligent
+        device, while background speakers (B-speakers) stand behind them and introduce activities such as speech,
+        phone calls, queuing, and walking.
+      </p>
+      <p>
+        The P1–P5 protocols cover single-speaker interaction, multi-speaker dialogue, overlapping speech, and
+        interference. The ratio of overlapping-speech segments to all speech segments is about <strong>25%</strong>.
+      </p>
+      <div class="row g-4 mt-2">
+        <div class="col-md-6 col-lg-3">
+          <div class="card feature-card h-100"><div class="card-body">
+            <div class="feature-icon"><i class="fa-solid fa-clock"></i></div>
+            <h5 class="card-title">Collection</h5>
+            <p class="card-text mb-0">Approximately 40-minute recording sessions.</p>
+          </div></div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card feature-card h-100"><div class="card-body">
+            <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+            <h5 class="card-title">Participants</h5>
+            <p class="card-text mb-0">1–5 F-speakers and 1–5 B-speakers per session.</p>
+          </div></div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card feature-card h-100"><div class="card-body">
+            <div class="feature-icon"><i class="fa-solid fa-tree"></i></div>
+            <h5 class="card-title">Environments</h5>
+            <p class="card-text mb-0">Two indoor and three outdoor locations.</p>
+          </div></div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card feature-card h-100"><div class="card-body">
+            <div class="feature-icon"><i class="fa-solid fa-layer-group"></i></div>
+            <h5 class="card-title">Modalities</h5>
+            <p class="card-text mb-0">Near-field audio, far-field array audio, and RGB video.</p>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recording scenes -->
+  <section class="section-section bg-light" id="scenes">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title">Recording Scenes</h2>
+      </div>
+      <p class="text-center text-muted mb-5">Five locations, deliberately outside the studio. Each location contributes distinct acoustic and visual conditions to the same corpus.</p>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="scene-card">
+            <img src="assets/img/data/building.png" alt="AISHELL8-RealScene recording participants at the building location">
+            <div class="scene-card-body">
+              <span class="scene-id">L1</span>
+              <h4>Building</h4>
+              <p>Outside the office building</p>
+              <div class="scene-meta">
+                <span><strong>Setting:</strong> Outdoor</span>
+                <span><strong>Hours:</strong> 19.24</span>
+                <span><strong>F-speakers:</strong> 34</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="scene-card">
+            <img src="assets/img/data/hall.png" alt="AISHELL8-RealScene recording participants at the hall location">
+            <div class="scene-card-body">
+              <span class="scene-id">L2</span>
+              <h4>Hall</h4>
+              <p>Residential hall</p>
+              <div class="scene-meta">
+                <span><strong>Setting:</strong> Indoor</span>
+                <span><strong>Hours:</strong> 26.10</span>
+                <span><strong>F-speakers:</strong> 43</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="scene-card">
+            <img src="assets/img/data/hotel.png" alt="AISHELL8-RealScene recording participants at the hotel location">
+            <div class="scene-card-body">
+              <span class="scene-id">L3</span>
+              <h4>Hotel</h4>
+              <p>Hotel public area</p>
+              <div class="scene-meta">
+                <span><strong>Setting:</strong> Indoor</span>
+                <span><strong>Hours:</strong> 20.95</span>
+                <span><strong>F-speakers:</strong> 34</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="scene-card">
+            <img src="assets/img/data/park.png" alt="AISHELL8-RealScene recording participants at the park location">
+            <div class="scene-card-body">
+              <span class="scene-id">L4</span>
+              <h4>Park</h4>
+              <p>Open park walkway</p>
+              <div class="scene-meta">
+                <span><strong>Setting:</strong> Outdoor</span>
+                <span><strong>Hours:</strong> 14.41</span>
+                <span><strong>F-speakers:</strong> 23</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="scene-card">
+            <img src="assets/img/data/street.png" alt="AISHELL8-RealScene recording participants at the street location">
+            <div class="scene-card-body">
+              <span class="scene-id">L5</span>
+              <h4>Street</h4>
+              <p>Active street environment</p>
+              <div class="scene-meta">
+                <span><strong>Setting:</strong> Outdoor</span>
+                <span><strong>Hours:</strong> 21.49</span>
+                <span><strong>F-speakers:</strong> 37</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="scene-card" style="display:flex;align-items:center;justify-content:center;background:var(--robo-light);">
+            <div class="text-center p-4">
+              <div class="feature-icon mx-auto"><i class="fa-solid fa-compass"></i></div>
+              <h4 class="mb-1" style="color:var(--robo-primary-dark);">Real Conversations</h4>
+              <p class="mb-0" style="color:var(--robo-muted);font-size:0.92rem;">Real environments. Synchronized evidence.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recording setup -->
+  <section class="section-section" id="setup">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title">Recording Setup</h2>
+      </div>
+      <p class="text-center text-muted mb-5">Synchronized capture across space and modality. The acquisition setup combines close-talking microphones, a circular microphone array, and three cameras positioned across the scene.</p>
+      <div class="row g-4 mb-4">
+        <div class="col-lg-6">
+          <figure class="figure-frame m-0">
+            <img src="assets/img/data/setup.png" alt="Schematic showing foreground and background speakers, close-talking microphones, a 16-microphone array, three cameras, distances, and camera angles">
+            <figcaption><strong>Recording geometry</strong> · Source schematic of the acquisition setup.</figcaption>
+          </figure>
+        </div>
+        <div class="col-lg-6">
+          <figure class="figure-frame m-0">
+            <img src="assets/img/data/hotel-scene.png" alt="Annotated hotel recording scene showing foreground speakers, background speakers, microphones, cameras, sound card, computer, and microphone array">
+            <figcaption><strong>Hotel deployment</strong> · Annotated source photograph showing the system in a real indoor location.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="table-responsive">
+        <table class="table table-striped align-middle">
+          <thead>
+            <tr><th style="width:50%;">Acquisition</th><th>Released data</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Circular 16-omnidirectional-microphone array, 10 cm diameter, 16 kHz, 16-bit</td>
+              <td>Uniformly selected 8-channel far-field WAV audio, 16 kHz</td>
+            </tr>
+            <tr>
+              <td>Close-talking high-fidelity microphone near each F-speaker's chin, 16 kHz, 16-bit</td>
+              <td>Single-channel near-field WAV audio for each F-speaker, 16 kHz</td>
+            </tr>
+            <tr>
+              <td>Three synchronized HD RGB cameras, 1280x720, 25 fps, 86x57 degree field of view</td>
+              <td>Foreground-speaker face AVI video, 256x256, 25 fps, D0/D1/D2</td>
+            </tr>
+            <tr>
+              <td>Cameras positioned at approximately 30-degree horizontal intervals</td>
+              <td>Three released views identified as D0 left, D1 center, and D2 right</td>
+            </tr>
+            <tr>
+              <td>Roland R-44 and computers synchronize device clocks; a prompt alignment sound supports post-processing</td>
+              <td>Audio, video, and TextGrid assets aligned by session naming fields</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Multi-view -->
+  <section class="section-section bg-light" id="views">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title">Synchronized Views</h2>
+      </div>
+      <p class="text-center text-muted mb-5">One park group, seen from D0, D1, and D2. Camera views are identified as left, center, and right in the released dataset.</p>
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="view-card">
+            <img src="assets/img/data/view-d0.png" alt="D0 left camera view of the same group of speakers in a park">
+            <div class="view-label">D0 <span>Left view</span></div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="view-card">
+            <img src="assets/img/data/view-d1.png" alt="D1 center camera view of the same group of speakers in a park">
+            <div class="view-label">D1 <span>Center view</span></div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="view-card">
+            <img src="assets/img/data/view-d2.png" alt="D2 right camera view of the same group of speakers in a park">
+            <div class="view-label">D2 <span>Right view</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interaction protocols -->
+  <section class="section-section" id="protocols">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title">Interaction Protocols</h2>
+      </div>
+      <p class="text-center text-muted mb-5">P1–P5 structure foreground dialogue and background interference.</p>
+      <div class="table-responsive">
+        <table class="table table-striped align-middle">
+          <thead>
+            <tr><th>Protocol</th><th>F-speakers</th><th>B-speakers</th><th>Behavior</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>P1</strong></td><td>1</td><td>1–2</td><td>One F-speaker interacts with an intelligent device; B-speakers queue and interfere.</td></tr>
+            <tr><td><strong>P2</strong></td><td>1</td><td>3–5</td><td>Same foreground interaction as P1, with more B-speakers.</td></tr>
+            <tr><td><strong>P3</strong></td><td>1</td><td>3–5</td><td>One or two B-speakers queue; the remaining B-speakers provide interference.</td></tr>
+            <tr><td><strong>P4</strong></td><td>2</td><td>3–5</td><td>The main F-speaker interacts with the device or the second F-speaker; B-speakers follow P3 behavior.</td></tr>
+            <tr><td><strong>P5</strong></td><td>3–5</td><td>1–5</td><td>Multiple F-speakers; behavior otherwise follows P4.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dataset statistics -->
+  <section class="section-section bg-light" id="statistics">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title">Dataset Statistics</h2>
+      </div>
+      <p class="text-center text-muted mb-5">A balanced corpus across locations and speakers. Train, Dev, and Eval share all five locations, with no foreground-speaker or session overlap between splits. The full corpus contains 86 male and 85 female foreground speakers.</p>
+
+      <h3 class="subsection-title">Location Profile</h3>
+      <div class="table-responsive mb-5">
+        <table class="table table-striped align-middle">
+          <thead>
+            <tr><th>ID</th><th>Location</th><th>Environment</th><th>Duration (h)</th><th>F-speakers</th><th>Groups</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>L1</td><td>Building</td><td>Outdoor</td><td>19.24</td><td>34</td><td>14</td></tr>
+            <tr><td>L2</td><td>Hall</td><td>Indoor</td><td>26.10</td><td>43</td><td>15</td></tr>
+            <tr><td>L3</td><td>Hotel</td><td>Indoor</td><td>20.95</td><td>34</td><td>14</td></tr>
+            <tr><td>L4</td><td>Park</td><td>Outdoor</td><td>14.41</td><td>23</td><td>10</td></tr>
+            <tr><td>L5</td><td>Street</td><td>Outdoor</td><td>21.49</td><td>37</td><td>17</td></tr>
+            <tr><td><strong>Total</strong></td><td>-</td><td>-</td><td><strong>102.19</strong></td><td><strong>171</strong></td><td><strong>70</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="subsection-title">Dataset Split</h3>
+      <div class="table-responsive mb-5">
+        <table class="table table-striped align-middle">
+          <thead>
+            <tr><th>Split</th><th>Duration (h)</th><th>Sessions</th><th>Groups</th><th>F-speakers</th><th>Male</th><th>Female</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Train</td><td>79.84</td><td>133</td><td>56</td><td>133</td><td>61</td><td>72</td></tr>
+            <tr><td>Dev</td><td>10.70</td><td>18</td><td>7</td><td>18</td><td>14</td><td>4</td></tr>
+            <tr><td>Eval</td><td>11.65</td><td>20</td><td>7</td><td>20</td><td>11</td><td>9</td></tr>
+            <tr><td><strong>Total</strong></td><td><strong>102.19</strong></td><td><strong>171</strong></td><td><strong>70</strong></td><td><strong>171</strong></td><td><strong>86</strong></td><td><strong>85</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="subsection-title">Distribution Charts</h3>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="stat-card">
+            <img src="assets/img/data/stat-duration.png" alt="Pie chart showing duration distribution across Building, Hall, Hotel, Park, and Street">
+            <div class="stat-caption">01 · Duration by location</div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="stat-card">
+            <img src="assets/img/data/stat-speakers.png" alt="Pie chart showing foreground-speaker count distribution across the five locations">
+            <div class="stat-caption">02 · F-speakers by location</div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="stat-card">
+            <img src="assets/img/data/stat-gender.png" alt="Pie chart showing 86 male and 85 female foreground speakers, approximately 51 and 49 percent">
+            <div class="stat-caption">03 · Gender distribution</div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="stat-card">
+            <img src="assets/img/data/stat-age.png" alt="Bar chart showing foreground-speaker age distribution in the source age bins">
+            <div class="stat-caption">04 · Age distribution</div>
+          </div>
+        </div>
+      </div>
+      <p class="text-muted mt-3 mb-0" style="font-size:0.88rem;">Age-bin counts are presented only in the source chart because exact textual counts are not provided in the approved source documents.</p>
+    </div>
+  </section>
+
+  <!-- Download -->
+  <section class="section-section" id="download">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title">Download</h2>
+      </div>
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-8">
+          <div class="card-info h-100">
+            <h3 class="subsection-title mt-0">Access the corpus through Hugging Face</h3>
+            <p>
+              AISHELL8-RealScene is distributed as a gated dataset for academic and non-commercial research.
+              Apply with an institutional email address and accept the dataset license terms on the dataset page.
+            </p>
+            <div class="alert alert-warning mb-3" role="alert">
+              <i class="fa-solid fa-file-shield me-2"></i>
+              <strong>License: CC BY-NC-SA 4.0</strong> — academic and non-commercial research use, subject to the published license terms.
+            </div>
+            <a class="btn btn-primary btn-lg" href="https://huggingface.co/datasets/SMIIP-lab/AISHELL8-RealScene" target="_blank" rel="noopener"><i class="fa-solid fa-cloud-arrow-down me-1"></i>Open Dataset on Hugging Face</a>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="card-info h-100">
+            <h4 class="mb-3" style="font-weight:700;color:var(--robo-primary-dark);">Release Summary</h4>
+            <ul class="track-list mt-0">
+              <li><i class="fa-solid fa-check-circle"></i><strong>Far-field:</strong> 8-channel WAV / 16 kHz</li>
+              <li><i class="fa-solid fa-check-circle"></i><strong>Near-field:</strong> Single-channel WAV / 16 kHz</li>
+              <li><i class="fa-solid fa-check-circle"></i><strong>Video:</strong> 256×256 AVI / 25 fps / D0–D2</li>
+              <li><i class="fa-solid fa-check-circle"></i><strong>Alignment:</strong> TextGrid transcription</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="subsection-title">Data Format &amp; Naming</h3>
+      <p class="text-muted">Released files use structured session fields for location, speakers, group, permutation, modality, view, and channel or speaker identity.</p>
+      <div class="row g-3">
+        <div class="col-lg-6">
+          <div class="pattern-block">
+            <h5>Far-field WAV</h5>
+            <pre><code>&lt;Location ID&gt;_&lt;Speaker IDs&gt;_&lt;Group ID&gt;_&lt;Permutation ID&gt;_Far_&lt;Channel ID&gt;.wav</code></pre>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="pattern-block">
+            <h5>Near-field WAV</h5>
+            <pre><code>&lt;Location ID&gt;_&lt;Speaker IDs&gt;_&lt;Group ID&gt;_&lt;Permutation ID&gt;_Near_&lt;Speaker ID&gt;.wav</code></pre>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="pattern-block">
+            <h5>Multi-view AVI</h5>
+            <pre><code>&lt;Location ID&gt;_&lt;Speaker IDs&gt;_&lt;Group ID&gt;_&lt;Permutation ID&gt;_&lt;View ID&gt;_&lt;Speaker ID&gt;.avi</code></pre>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="pattern-block">
+            <h5>TextGrid transcription</h5>
+            <pre><code>&lt;Location ID&gt;_&lt;Speaker IDs&gt;_&lt;Group ID&gt;_&lt;Permutation ID&gt;_Near_&lt;Speaker ID&gt;.TextGrid</code></pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-strip mt-5">
+        <img src="assets/img/data/participants-campus.png" alt="Participants during an outdoor campus session">
+        <img src="assets/img/data/participants-lobby.png" alt="Participants in an indoor lobby session">
+        <img src="assets/img/data/participants-park.png" alt="Participants during an outdoor park session">
+        <img src="assets/img/data/participants-street.png" alt="Participants during an outdoor street session">
+        <img src="assets/img/data/participants-hotel.png" alt="Participants during an indoor hotel session">
+      </div>
+    </div>
+  </section>
+
+  <!-- Publication -->
+  <section class="section-section bg-light" id="publication">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title">Publication</h2>
+      </div>
+      <p class="text-center text-muted mb-4">The accompanying paper introduces AISHELL8-RealScene in the context of robust audio-visual speech recognition.</p>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card-info h-100">
+            <span class="badge badge-new mb-2">2026</span>
+            <h4 style="font-weight:700;color:var(--robo-primary-dark);font-size:1.12rem;">M2S-AVSR: Modality-aware Multi-view Self-supervised Representation for Robust Audio-Visual Speech Recognition</h4>
+            <p class="mb-3">Fei Su, Cancan Li, Ming Li, Juan Liu</p>
+            <a class="btn btn-primary" href="https://arxiv.org/abs/2606.05763" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines me-1"></i>Read on arXiv</a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card-info h-100">
+            <h4 class="mb-3" style="font-weight:700;color:var(--robo-primary-dark);">BibTeX</h4>
+            <pre style="background:var(--robo-light);border-radius:8px;padding:14px;margin:0;font-size:0.8rem;white-space:pre-wrap;"><code>@misc{su2026m2savsrmodalityawaremultiviewselfsupervised,
+  title={M2S-AVSR: Modality-aware Multi-view Self-supervised Representation for Robust Audio-Visual Speech Recognition},
+  author={Fei Su and Cancan Li and Ming Li and Juan Liu},
+  year={2026},
+  eprint={2606.05763},
+  archivePrefix={arXiv},
+  primaryClass={eess.AS},
+  url={https://arxiv.org/abs/2606.05763}
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research directions -->
+  <section class="section-section" id="applications">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title">Research Directions</h2>
+      </div>
+      <p class="text-center text-muted mb-5">Research directions grounded in realistic capture. The corpus supports work across speech recognition and multimodal understanding without prescribing a single downstream task.</p>
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="card feature-card h-100"><div class="card-body">
+            <div class="feature-icon"><i class="fa-solid fa-microphone"></i></div>
+            <h5 class="card-title">Automatic Speech Recognition</h5>
+            <p class="card-text mb-0">Research robust Mandarin recognition across near-field and far-field conditions, real environmental interference, and conversational speech.</p>
+          </div></div>
+        </div>
+        <div class="col-lg-4">
+          <div class="card feature-card h-100"><div class="card-body">
+            <div class="feature-icon"><i class="fa-solid fa-video"></i></div>
+            <h5 class="card-title">Audio-Visual Speech Recognition</h5>
+            <p class="card-text mb-0">Study synchronized audio and three visual viewpoints for recognition under viewpoint variation, speaker interference, and changing acoustic conditions.</p>
+          </div></div>
+        </div>
+        <div class="col-lg-4">
+          <div class="card feature-card h-100"><div class="card-body">
+            <div class="feature-icon"><i class="fa-solid fa-brain"></i></div>
+            <h5 class="card-title">Speech &amp; Multimodal Understanding</h5>
+            <p class="card-text mb-0">Explore conversational, overlapping, and multi-speaker audio-visual signals while retaining the temporal structure of realistic interaction.</p>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Acknowledgements -->
+  <section class="section-section bg-light" id="acknowledgements">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="section-title">Acknowledgements</h2>
+      </div>
+      <p class="text-center mb-0">
+        AISHELL8-RealScene was recorded by <strong>AISHELL Technology</strong>; the copyright is held by
+        <strong>Wuhan University</strong>. We thank all recording participants and the organizers of the
+        WildTalk-AVSR 2027 Challenge.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container text-center">
+      <p class="mb-1">AISHELL8-RealScene · Data page of the <a href="index.html">WildTalk-AVSR 2027 Challenge</a></p>
+      <p class="mb-0" style="font-size:0.85rem;">Copyright © 2026 WildTalk-AVSR 2027 Challenge</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/scripts.js"></script>
+</body>
+</html>
